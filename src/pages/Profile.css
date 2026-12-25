@@ -1,0 +1,30 @@
+.profile-page { min-height: 70vh; background: #fffaf7; color: #211d1b; }
+.profile-heading { max-width: 620px; margin: 1rem auto 3rem; text-align: center; }
+.profile-kicker, .profile-label { color: #c92835; font-size: .74rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+.profile-heading h1 { margin: .7rem 0 1rem; font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1; letter-spacing: -.05em; }
+.profile-heading p, .profile-muted { color: #756d69; }
+.profile-card { padding: clamp(1.4rem, 4vw, 2.5rem); border: 1px solid #eadbd4; background: #fff; box-shadow: 0 18px 45px rgba(55, 29, 20, .06); }
+.profile-card h2 { margin: .65rem 0 1.5rem; font-size: 1.7rem; letter-spacing: -.035em; }
+.profile-card label { display: block; margin-bottom: .8rem; color: #39312d; font-size: .8rem; font-weight: 600; }
+.profile-card input, .profile-card textarea { display: block; width: 100%; margin-top: .4rem; padding: .7rem .8rem; border: 1px solid #e3d8d3; border-radius: 2px; color: #211d1b; font-size: .88rem; }
+.profile-card input:focus, .profile-card textarea:focus { outline: 0; border-color: #c92835; box-shadow: 0 0 0 .2rem rgba(201, 40, 53, .1); }
+.profile-button { width: 100%; margin-top: .8rem; border-radius: 2px; }
+.profile-tabs { display: grid; grid-template-columns: 1fr 1fr; margin: -2.5rem -2.5rem 2rem; border-bottom: 1px solid #eadbd4; }
+.profile-tabs button { padding: 1rem; border: 0; border-bottom: 2px solid transparent; background: #fff; color: #8d807a; font-weight: 600; }
+.profile-tabs button.active { border-bottom-color: #c92835; color: #c92835; }
+.profile-message { max-width: 620px; margin: -1.5rem auto 2rem; padding: .8rem 1rem; border: 1px solid #b7dfc4; background: #edf9f0; color: #176b35; font-size: .85rem; text-align: center; }
+.profile-card-heading { display: flex; justify-content: space-between; align-items: start; margin-bottom: 1.5rem; }
+.profile-card-heading h2 { margin-bottom: 0; }
+.address-card h2 { font-size: 1.45rem; }
+.saved-address { display: flex; justify-content: space-between; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid #eadbd4; }
+.saved-address strong { font-size: .85rem; }
+.saved-address p { max-width: 270px; margin: .25rem 0 0; color: #756d69; font-size: .8rem; line-height: 1.5; }
+.saved-address button { align-self: start; border: 0; background: transparent; color: #c92835; }
+.add-address { display: grid; gap: .6rem; margin-top: 1.3rem; }
+.add-address input, .add-address textarea { margin: 0; }
+.add-address button { justify-self: start; border-radius: 2px; }
+.profile-next { display: flex; gap: .9rem; margin-top: 1rem; padding: 1.2rem; background: #f4e7df; }
+.profile-next > i { color: #c92835; font-size: 1.4rem; }
+.profile-next p { margin: .25rem 0 .5rem; color: #756d69; font-size: .8rem; line-height: 1.5; }
+.profile-next a { color: #c92835; font-size: .8rem; font-weight: 600; text-decoration: none; }
+@media (max-width: 575px) { .profile-tabs { margin: -1.4rem -1.4rem 1.5rem; } }

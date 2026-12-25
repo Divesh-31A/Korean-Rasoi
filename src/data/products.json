@@ -1,0 +1,47 @@
+[
+
+    {
+        "id":1,
+        "title":"Korean Masala Ramen",
+        "images":"/img/ramen.jpg",
+        "discription":" Spicy Korean ramen blended with aromatic Indian spices.",
+        "price":"249"
+    },
+    {
+        "id":2,
+        "title":"Korean Fried Chicken",
+        "images":"/img/chicken.jpeg",
+        "discription":"Crispy chicken coated in sweet and spicy Korean sauce.",
+        "price":"349"
+    },
+    {
+        "id":3,
+        "title":"Spicy Tteokbokki",
+        "images":"/img/tteokbokki.webp",
+        "discription":"Soft rice cakes cooked in a rich spicy Korean sauce.",
+        "price":"229"
+    },
+    {
+        "id":4,
+        "title":"Kimchi Fried Rice",
+        "images":"/img/kimchifiredrice.jpg",
+        "discription":"Flavorful fried rice tossed with vegetables and kimchi.",
+        "price":"279"
+    },
+    {
+        "id":5,
+        "title":"Korean Paneer Bowl",
+        "images":"/img/pannerbowl.jpg",
+        "discription":"Korean-style paneer served with rice and vegetables.",
+        "price":"299"
+    },
+    {
+        "id":6,
+        "title":"Crispy Mandu",
+        "images":"/img/mandu.jpg",
+        "discription":"Golden dumplings served with a spicy dipping sauce.",
+        "price":"219"
+    }
+
+
+]

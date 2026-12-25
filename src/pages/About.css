@@ -1,0 +1,40 @@
+.about-page { background: #fffaf7; color: #211d1b; }
+.about-intro { min-height: 470px; display: flex; align-items: end; padding: 5rem 0 5rem; color: #fff; background-color: #2a1812; background-position: center 48%; background-size: cover; }
+.about-intro-copy { max-width: 650px; }
+.about-kicker, .about-label { color: #c92835; font-size: .74rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.about-kicker { color: #ffcbbb; }
+.about-intro h1 { margin: .9rem 0 1.1rem; font-size: clamp(3.3rem, 7vw, 6rem); line-height: .95; letter-spacing: -.055em; }
+.about-intro h1 em { color: #ffc0aa; font-family: Georgia, serif; font-weight: 400; }
+.about-intro p { max-width: 500px; color: #f9e9e2; font-size: 1.08rem; line-height: 1.7; }
+.about-story { padding: 7rem 0; }
+.about-image-frame { height: 540px; overflow: hidden; }
+.about-image-frame img, .about-room img { width: 100%; height: 100%; object-fit: cover; }
+.about-copy { padding-left: 3rem; }
+.about-copy h2, .about-values h2, .about-room h2 { margin: .7rem 0 1.4rem; font-size: clamp(2.2rem, 4vw, 3.7rem); line-height: 1.05; letter-spacing: -.05em; }
+.about-copy p, .about-values > .container > .row p, .about-room-copy p { max-width: 490px; color: #756d69; line-height: 1.85; }
+.about-signature { margin-top: 2rem; padding-left: 1rem; border-left: 2px solid #c92835; color: #756d69; font-family: Georgia, serif; font-size: 1.1rem; font-style: italic; }
+.about-signature strong { display: block; color: #211d1b; font-weight: 400; }
+.about-values { padding: 6rem 0; background: #211d1b; color: #fff; }
+.about-values .about-label { color: #ffad98; }
+.about-values h2 { margin-bottom: 0; }
+.about-values > .container > .row p { color: #c9b9b1; margin: 0 0 .3rem; }
+.value-item { position: relative; min-height: 265px; padding: 2rem; border-top: 1px solid #66514a; }
+.value-item > span { color: #ffad98; font-size: .75rem; font-weight: 700; letter-spacing: .12em; }
+.value-item i { display: block; margin: 2.5rem 0 1rem; color: #ffad98; font-size: 1.55rem; }
+.value-item h3 { font-size: 1.2rem; }
+.value-item p { color: #ad9b93; font-size: .9rem; line-height: 1.7; }
+.about-room { padding: 7rem 0; }
+.about-room-copy { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 4rem; background: #f4e7df; }
+.about-room-copy h2 { font-size: 3rem; }
+.about-room-copy p { margin-bottom: 2rem; }
+.about-room img { min-height: 460px; }
+
+@media (max-width: 767px) {
+  .about-intro { min-height: 450px; padding-bottom: 3rem; }
+  .about-intro h1 { font-size: 3.5rem; }
+  .about-story, .about-room { padding: 4rem 0; }
+  .about-image-frame { height: 380px; }
+  .about-copy { padding: 0; }
+  .about-room-copy { padding: 2.5rem 1.5rem; }
+  .about-room img { min-height: 320px; }
+}
