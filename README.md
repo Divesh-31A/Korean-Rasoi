@@ -1,16 +1,62 @@
-# React + Vite
+# 🍜 Korean Rasoi
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Korean Flavours, Indian Heart.**
 
-Currently, two official plugins are available:
+Korean Rasoi is a restaurant website concept that brings together Korean-inspired cuisine and Indian flavours. It features a modern restaurant interface with food showcases, menu navigation and table reservation options.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🏠 **Home Page** – Attractive hero section showcasing Korean and Indian fusion cuisine.
+- 🍜 **Menu** – Explore the restaurant's food menu.
+- ℹ️ **About** – Restaurant information section.
+- ⭐ **Reviews** – Customer review section.
+- 📞 **Contact** – Contact information section.
+- 👤 **Profile** – User profile navigation.
+- 🛒 **Shopping Cart** – Cart interface with item count.
+- 📅 **Table Reservation** – Option to reserve a restaurant table.
+- 🎉 **Promotional Banner** – Special offers and announcements.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the Oxlint configuration
+- React.js
+- JavaScript
+- HTML5
+- CSS3
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 📸 Screenshots
+
+### Homepage
+
+![Korean Rasoi Homepage](screenshots/homepage.png)
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Divesh-31A/Korean-Rasoi.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd Korean-Rasoi
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 👨‍💻 Developer
+
+**Divesh Prasad**
+
+GitHub: https://github.com/Divesh-31A
